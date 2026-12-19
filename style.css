@@ -6,8 +6,9 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-  color: #222;
+  background: linear-gradient(135deg, #111827, #1d4ed8);
+  color: #ffffff;
+  background-attachment: fixed;
 }
 
 h1 {
@@ -31,7 +32,7 @@ nav a {
   font-weight: bold;
 }
 .hero {
-  background: linear-gradient(135deg, #111827, #1d4ed8);
+  background: transparent;
   color: white;
   text-align: center;
   padding: 100px 20px;
@@ -50,24 +51,32 @@ nav a {
   max-width: 1000px;
   margin: 50px auto;
   padding: 30px;
-  background: white;
+  background: #151515;
+  color: #ffffff;
   border-radius: 10px;
 }
 
 .content h2 {
   font-size: 30px;
   margin-bottom: 20px;
-  color: #1d4ed8;
+  color: #4da6ff;
+}
+
+.content h3 {
+  color: #4da6ff;
 }
 
 .content p {
   margin-bottom: 15px;
+  color: #ffffff;
 }
 
 .content ul {
   padding-left: 25px;
   line-height: 2;
+  color: #ffffff;
 }
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -81,8 +90,8 @@ th, td {
 }
 
 th {
-  background-color: #1d4ed8;
-  color: white;
+  background-color: #222222;
+  color: #ffffff;
 }
 
 tr:nth-child(even) {
@@ -96,7 +105,8 @@ tr:nth-child(even) {
 }
 
 .member-card {
-  background: #f2f5fa;
+  background: #222222;
+  color: #ffffff;
   padding: 15px;
   text-align: center;
   border-radius: 8px;
@@ -166,4 +176,118 @@ footer p {
     padding: 8px 4px;
     font-size: 13px;
   }
+}
+.match-photo{
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.match-photo img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.match-card h3{
+  margin-bottom: 5px;
+}
+.match-card p{
+  margin-bottom: 5px;
+}
+.match-card .match-score{
+  margin-top: 0;
+}
+.recruit {
+  text-align: center;
+  margin-top: 30px;
+  padding: 25px;
+  background: #151515;
+  color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.recruit {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  box-sizing: border-box;
+  text-align: center;
+}
+.team-photo{
+  width: 100%;
+  margin: 20px auto;
+  text-align: center;
+}
+.team-photo img{
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  display: 0 auto;
+  border-radius: 12px;
+}
+.recruit {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  box-sizing: border-box;
+  text-align: center;
+}
+.event-photo {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.event-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.event-photo {
+  text-align: center;
+}
+
+.event-photo h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.event-photo h3 {
+  width: 100%;
+  text-align: center !important;
+  display: block;
+  margin: 0 auto 15px;
+}
+.event-title {
+  text-align: center;
+  width: 100%;
+  margin: 20px auto;
+}
+table tr {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+table td {
+  color: #ffffff;
+}
+
+table th {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+#ranking table tr {
+  background-color: #222222 !important;
+  color: #ffffff !important;
+}
+
+#ranking table td {
+  background-color: #222222 !important;
+  color: #ffffff !important;
+}
+
+#news a {
+  color: #ffffff;
+  text-decoration: none;
 }
